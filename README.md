@@ -1,5 +1,7 @@
 # ip6.biz-web (Versão em Português — PT-BR)
 
+> **Demo funcional no ar:** [https://ip6.mauro.pro.br](https://ip6.mauro.pro.br)
+
 Aplicação web em **ASP.NET Core / Blazor (.NET 10.0)** para testes completos de conectividade **IPv4 / IPv6**, diagnóstico de **DNS** (NSv4 / NSv6), medição de **fallback do navegador** (*Happy Eyeballs*), teste de **ICMPv6** e **caixa de ferramentas IPv6**.
 
 Projeto originalmente criado por **Laura Hausmann (Zotan)** ([git.ztn.sh/zotan/ip6.biz-web](https://git.ztn.sh/zotan/ip6.biz-web)), adaptado, corrigido para execução em containers LXC e traduzido para Português (`pt-BR`).
