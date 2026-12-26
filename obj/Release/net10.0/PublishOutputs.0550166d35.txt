@@ -1,0 +1,9 @@
+/opt/ip6.biz-web/publish/ip6.biz-web
+/opt/ip6.biz-web/publish/appsettings.Development.json
+/opt/ip6.biz-web/publish/appsettings.json
+/opt/ip6.biz-web/publish/ip6.biz-web.dll
+/opt/ip6.biz-web/publish/ip6.biz-web.runtimeconfig.json
+/opt/ip6.biz-web/publish/ip6.biz-web.pdb
+/opt/ip6.biz-web/publish/MaxMind.Db.dll
+/opt/ip6.biz-web/publish/MaxMind.GeoIP2.dll
+/opt/ip6.biz-web/publish/ip6.biz-web.deps.json

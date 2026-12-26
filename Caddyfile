@@ -1,0 +1,29 @@
+&(ip6.biz-handler) {
+	rewrite / /plain
+	header Access-Control-Allow-Origin https://ip6.mauro.pro.br
+	reverse_proxy 127.0.0.1:18460
+}
+
+ip6.mauro.pro.br {
+	@curl header User-Agent curl*
+	redir @curl https://any.ip6.mauro.pro.br permanent
+
+	reverse_proxy 127.0.0.1:18460
+}
+
+(ip6.biz) {
+	bind {args[:]}
+	invoke ip6.biz-handler
+}
+
+any.ip6.mauro.pro.br {
+	import ip6.biz 44.30.235.12 [2a0f:85c1:c30:1000::a6a4]
+}
+
+v4.ip6.mauro.pro.br f6.ip6.mauro.pro.br v4.z4.ip6.mauro.pro.br v4.z6.ip6.mauro.pro.br {
+	import ip6.biz 44.30.235.12
+}
+
+v6.ip6.mauro.pro.br f4.ip6.mauro.pro.br v6.z4.ip6.mauro.pro.br v6.z6.ip6.mauro.pro.br {
+	import ip6.biz [2a0f:85c1:c30:1000::a6a4]
+}

@@ -1,0 +1,233 @@
+﻿@page "/"
+
+<PageTitle>ip6.mauro.pro.br</PageTitle>
+<HeadContent>
+    <link rel="stylesheet" href="@Assets["css/connectivity.css"]"/>
+</HeadContent>
+<div class="navbar navbar-default navbar-fixed-top">
+    <div class="container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="/">ip6.mauro.pro.br</a>
+        </div>
+        <div class="navbar-collapse collapse">
+            <ul class="nav navbar-nav">
+                <li class="active internal">
+                    <a href="/" title="Conectividade">Conectividade</a>
+                </li>
+                <li class="internal">
+                    <a href="/tools" title="Ferramentas">Ferramentas</a>
+                </li>
+            </ul>
+            <ul class="nav navbar-nav navbar-right">
+                <li class="internal">
+                    <a href="https://zotan.pw" target="_blank" title="Criado por ~zotan">Criado por ~zotan</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+<div class="container">
+    <br/>
+    <noscript>
+        <style>
+            .jsonly {
+                display: none
+            }
+        </style>
+        <div class="noscript-warning">O JavaScript está desativado. Visite estas páginas para obter informações sem JavaScript:</div>
+        <br/>
+        <a class="btn btn-primary" href="https://ip.zotan.services">Automático</a>
+        <a class="btn btn-primary" href="https://ip4.zotan.services">IPv4</a>
+        <a class="btn btn-primary" href="https://ip6.zotan.services">IPv6</a>
+    </noscript>
+    <div class="connectivity jsonly">
+        <div class="row">
+            <div class="col-lg-6 col-md-7">
+                <div class="panel panel-default">
+                    <div class="panel-heading">
+                        <span id="refresh_ipv4" class="glyphicon glyphicon-refresh pull-right refresh"></span>
+                        <h3 class="panel-title">Conectividade IPv4</h3>
+                    </div>
+                    <div class="panel-body">
+                        <table id="v4_conn" class="table">
+                            <tr>
+                                <th>IPv4</th>
+                                <td class="proto_supported"></td>
+                                <td><span class="glyphicon glyphicon-question-sign" data-toggle="popover"
+                                          data-trigger="hover"
+                                          data-content="Este teste determina se você possui conectividade IPv4"></span></td>
+                            </tr>
+                            <tr>
+                                <th>Endereço</th>
+                                <td class="proto_address"></td>
+                                <td>
+                                    <span class="glyphicon glyphicon-question-sign" data-toggle="popover"
+                                          data-trigger="hover"
+                                          data-content="Este é o endereço pelo qual você é identificado em sites somente IPv4"></span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Hostname</th>
+                                <td class="proto_hostname"></td>
+                                <td>
+                                    <span class="glyphicon glyphicon-question-sign" data-toggle="popover"
+                                          data-trigger="hover"
+                                          data-content="Este é o hostname pelo qual você é identificado em sites somente IPv4"></span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Provedor (ISP)</th>
+                                <td class="proto_isp"></td>
+                                <td><span class="glyphicon glyphicon-question-sign" data-toggle="popover"
+                                          data-trigger="hover"
+                                          data-content="Este é o provedor de rede ao qual o seu endereço IPv4 pertence"></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="panel panel-default">
+                    <div class="panel-heading">
+                        <span id="refresh_ipv6" class="glyphicon glyphicon-refresh pull-right refresh"></span>
+                        <h3 class="panel-title">Conectividade IPv6</h3>
+                    </div>
+                    <div class="panel-body">
+                        <table id="v6_conn" class="table">
+                            <tr>
+                                <th>IPv6</th>
+                                <td class="proto_supported"></td>
+                                <td><span class="glyphicon glyphicon-question-sign" data-toggle="popover"
+                                          data-trigger="hover"
+                                          data-content="Este teste determina se você possui conectividade IPv6"></span></td>
+                            </tr>
+                            <tr>
+                                <th>ICMP</th>
+                                <td class="proto_icmp"></td>
+                                <td>
+									<span
+                                        class="glyphicon glyphicon-question-sign"
+                                        data-toggle="popover"
+                                        data-trigger="hover"
+                                        data-content="Este teste determina se algum dispositivo entre você e este site está bloqueando IPv6-ICMP, um protocolo obrigatório para o IPv6 funcionar corretamente"
+                                    ></span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Endereço</th>
+                                <td class="proto_address"></td>
+                                <td>
+                                    <span class="glyphicon glyphicon-question-sign" data-toggle="popover"
+                                          data-trigger="hover"
+                                          data-content="Este é o endereço pelo qual você é identificado em sites com suporte a IPv6"></span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Hostname</th>
+                                <td class="proto_hostname"></td>
+                                <td>
+                                    <span class="glyphicon glyphicon-question-sign" data-toggle="popover"
+                                          data-trigger="hover"
+                                          data-content="Este é o hostname pelo qual você é identificado em sites com suporte a IPv6"></span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Provedor (ISP)</th>
+                                <td class="proto_isp"></td>
+                                <td><span class="glyphicon glyphicon-question-sign" data-toggle="popover"
+                                          data-trigger="hover"
+                                          data-content="Este é o provedor de rede ao qual o seu endereço IPv6 pertence"></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-5">
+                <div class="panel panel-default">
+                    <div class="panel-heading">
+                        <span id="refresh_browser" class="glyphicon glyphicon-refresh pull-right refresh"></span>
+                        <h3 class="panel-title">Navegador</h3>
+                    </div>
+                    <div class="panel-body">
+                        <table id="browser" class="table">
+                            <tr>
+                                <th>Padrão</th>
+                                <td class="browser_default"></td>
+                                <td>
+									<span
+                                        class="glyphicon glyphicon-question-sign"
+                                        data-toggle="popover"
+                                        data-trigger="hover"
+                                        data-content="Este é o protocolo padrão usado pelo seu navegador para sites que suportam IPv6 e IPv4"
+                                    ></span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Fallback</th>
+                                <td class="browser_fallback"></td>
+                                <td>
+									<span
+                                        class="glyphicon glyphicon-question-sign"
+                                        data-toggle="popover"
+                                        data-trigger="hover"
+                                        data-content="Isto testa se o seu navegador faz fallback corretamente para o outro protocolo caso o protocolo padrão não esteja funcionando"
+                                    ></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="panel panel-default">
+                    <div class="panel-heading">
+                        <span id="refresh_dns" class="glyphicon glyphicon-refresh pull-right refresh"></span>
+                        <h3 class="panel-title">DNS</h3>
+                    </div>
+                    <div class="panel-body">
+                        <table id="dns" class="table">
+                            <tr>
+                                <th>NSv4 + IPv4</th>
+                                <td class="dns_dns4_ip4"></td>
+                                <td><span class="glyphicon glyphicon-question-sign" data-toggle="popover"
+                                          data-trigger="hover"
+                                          data-content="Isto testa se você consegue acessar sites servidos por servidores DNS somente IPv4 via IPv4"></span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>NSv4 + IPv6</th>
+                                <td class="dns_dns4_ip6"></td>
+                                <td><span class="glyphicon glyphicon-question-sign" data-toggle="popover"
+                                          data-trigger="hover"
+                                          data-content="Isto testa se você consegue acessar sites servidos por servidores DNS somente IPv4 via IPv6"></span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>NSv6 + IPv4</th>
+                                <td class="dns_dns6_ip4"></td>
+                                <td><span class="glyphicon glyphicon-question-sign" data-toggle="popover"
+                                          data-trigger="hover"
+                                          data-content="Isto testa se você consegue acessar sites servidos por servidores DNS somente IPv6 via IPv4"></span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>NSv6 + IPv6</th>
+                                <td class="dns_dns6_ip6"></td>
+                                <td><span class="glyphicon glyphicon-question-sign" data-toggle="popover"
+                                          data-trigger="hover"
+                                          data-content="Isto testa se você consegue acessar sites servidos por servidores DNS somente IPv6 via IPv6"></span>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="@Assets["js/vendor/jquery.min.js"]"></script>
+<script src="@Assets["js/vendor/bootstrap.min.js"]"></script>
+<script src="@Assets["js/connectivity.js"]"></script>

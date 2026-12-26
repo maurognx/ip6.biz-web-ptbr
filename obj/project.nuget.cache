@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "uxcwwcarQWQ=",
+  "success": true,
+  "projectFilePath": "/opt/ip6.biz-web/ip6.biz-web.csproj",
+  "expectedPackageFiles": [
+    "/root/.nuget/packages/maxmind.db/4.3.4/maxmind.db.4.3.4.nupkg.sha512",
+    "/root/.nuget/packages/maxmind.geoip2/5.4.1/maxmind.geoip2.5.4.1.nupkg.sha512",
+    "/root/.nuget/packages/microsoft.aspnetcore.app.internal.assets/10.0.16/microsoft.aspnetcore.app.internal.assets.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}
